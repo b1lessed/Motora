@@ -1,0 +1,19 @@
+# Служебные папки Flutter и Android
+mobile/.dart_tool/
+mobile/build/
+mobile/android/.gradle/
+mobile/android/.kotlin/
+mobile/android/app/build/
+
+# Локальные настройки
+mobile/android/local.properties
+
+# Сгенерированные файлы
+mobile/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# Логи
+*.log
